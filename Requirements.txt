@@ -1,0 +1,30 @@
+Requirements.txt
+
+# Data manipulation and analysis
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+joblib
+
+# Natural Language Processing
+nltk
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+
+# Testing
+pytest
+
+# Optional: Web application (install when the team chooses Streamlit)
+# streamlit
+
+# Optional: Transformer-based models for later experimentation
+# transformers
+# torch
